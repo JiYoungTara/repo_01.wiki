@@ -14,6 +14,14 @@
 - whereis java : 명령어의 실행파일 위치, 소스 위치, man 페이지파일의 위치를 찾아줌 -> java: /usr/bin/java /usr/lib/java /etc/java /usr/share/java /usr/share/man/man1/java.1.gz
 - locate .txt : 패턴의 파일들을 찾고자 할 때 사용. 현재시스템에 존재하는 .txt에 해당하는 파일을 찾음.
 
+## who  ... 뭔말인지 아직 모르겟다..;
+- users : 현재 로그인한 아이디 목록을 보여준다.
+- id : 현재 내가 로그인한 사용자의 정보를 출력해준다.
+- whoami : 현재 내가 로그인한 사용자를 보여준다.
+- who am i : 내가 처음 로그인한 기준으로 정보를 보여준다. 
+- w : 로그인된 사용자와 수행중인 작업을 출력해준다.
+- whoami : 
+
 ## netstat : network staistics -> 전송제어 프로토콜, 라우팅 테이블, 수 많은 네트워크 인터페이스 |  net-tools 의 일부
 - netstat -atnp : a=all | t=tcp trotocal | n=다른pc와 연결되어있는 포트번호 확인 | p=processID
 - ip가 0.0.0.0 이라면 all interface를 받는다. 모든 ip에 대해 열려있다
