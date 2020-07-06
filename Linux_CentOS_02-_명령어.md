@@ -26,3 +26,9 @@
 - netstat -atnp : a=all | t=tcp trotocal | n=다른pc와 연결되어있는 포트번호 확인 | p=processID
 - ip가 0.0.0.0 이라면 all interface를 받는다. 모든 ip에 대해 열려있다
 - ip가 127.0.0.1 로 되어있다면 loopback이라는 뜻으로 자기자신만 호출가능한 상태 
+
+## cURL
+- curl http://127.0.0.1/rkqtehfdl  : 웹 요청도구. REST 어플리케이션 개발 테스트시에 유용하게 사용.(일반 GET요청)
+
+## grep
+- |grep  : 특정문자열을 찾고자 할 때 사용함. (검색결과가 많을 경우 |grep 해당문자열 을 해주면 해당조건에 부합한것만 찾아줌)
