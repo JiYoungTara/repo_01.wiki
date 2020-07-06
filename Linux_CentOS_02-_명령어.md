@@ -1,0 +1,15 @@
+## ./  ~/   
+- ./ : dll등이나 binary 같은 항목을 실행할 때
+- ~/ : root 를 나타냄
+
+## cat  more  tail
+- cat test(파일명) : test 파일을 열어봄. (텍스트로 된 파일의 경우 정상적으로 출력. 바이너리 파일은 출력은 하지만 알아볼 수 없음) 
+- more test(파일명) : test파일열고 그 페이지에서 vi로 파일을 열어서 편집할 수도 있음. 텍스트 파일의 내용을 한 페이지씩 차례대로 확인가능
+- tail test(파일명) : 특정파일에 계속 추가되는 모든 내용을 모니터링 할 수 있음 (네트워크상태 같은거 실시간 확인) 
+|| /var/log/디렉토리에 존재하는 많은 시스템로그파일들의 로그 파일들에 저장되는 내용들을 실시간으로 모니터링하기 위한 용도.
+- tail -n 20 test : 마지막 부분의 20개 행 까지 출력
+
+## which  whereis  locate
+- which java : 명령어의 위치를 찾아주는 명령어로써 -> 옆의 결과는 /bin/java  로 나타날 것
+- whereis java : 명령어의 실행파일 위치, 소스 위치, man 페이지파일의 위치를 찾아줌 -> java: /usr/bin/java /usr/lib/java /etc/java /usr/share/java /usr/share/man/man1/java.1.gz
+- locate .txt : 패턴의 파일들을 찾고자 할 때 사용. 현재시스템에 존재하는 .txt에 해당하는 파일을 찾음.
