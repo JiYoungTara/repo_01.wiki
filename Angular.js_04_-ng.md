@@ -9,3 +9,4 @@
 ``` <input type="email" name="myAddress" ng-model="text"> ```
 ```<span ng-show="myApp.myAddress.$error.email">Not a valid e-mail address</span>```
 - ng-repeat="x in arrray"  : 배열만큼 반복. 주로 ```<li ng-repeat="x in names" > ```으로 사용  
+- ng-repeat="x in array | filter:inputStr  | orderBy : scopeOrder"  : filter를 통해 해당되는 것만 array 해줌. orderBy를 통해 정렬함
