@@ -60,4 +60,5 @@ __ 두껍게 __
 ```
 [구글입니다] (https://google.com)
 [네이버모오바일] https://m.naver.com
-[GitHub][1]  : 문서 안에서 [참조링크] 이거 그대로 사용가능함
+[GitHub][1]  
+[1] : https://github.com
