@@ -65,13 +65,72 @@ __ 두껍게 __
 [GitHub] [1]  
 [1](https://github.com)
 
+### 5. 코드 강조
+````
+```html
+<a href = "https://naver.com" target = "_blank"> naver </a>
+```
 
-### 5. 이미지 
+```javascript
+function func(){
+var a = 'A'
+return a;
+}
+```
+
+```bash
+$vim ./appinsightor_conf
+```
+````
+
+
+```html
+<a href = "https://naver.com" target = "_blank"> naver </a>
+```
+
+```javascript
+function func(){
+var a = 'A'
+return a;
+}
+```
+
+```bash
+$vim ./appinsightor_conf
+```
+
+### 6. 줄 바꿈 
+```
+안녕? 줄바꿈을 할거야.  
+띄어쓰기를 두번하고  
+ 엔터를 쳐야 되는거야.<br>
+`<br>`도 되는지 모르겠네~ 
+```
+안녕? 줄바꿈을 할거야.  
+띄어쓰기를 두번하고  
+ 엔터를 쳐야 되는거야.<br>
+`<br>`도 되는지 모르겠네~  
+
+
+### 수평선
+```
+--- 
+간격있는 점선 생김
+*** 
+간격없는 실선 생김
+```
+--- 
+간격있는 점선 생김
+*** 
+간격없는 실선 생김
+
+
+### 8. 이미지 
 ```
 이미지 앞에는 ![]() 를 붙인다. 
 ![대체 텍스트 (강동원) ]:(https://post-phinf.pstatic.net/MjAxOTAzMTJfNDAg/MDAxNTUyMzk1MzczOTEy.QwkIVHLfolexKKpMEro61F6gpr8uRUF8gu0NSkm_oM4g.00uYpoIpUVfYOFgSdLytBfYoEs3k0yJsCglgUE_IRacg.JPEG/1.jpg?type=w1200)
 ```
 이미지 앞에는 ![]() 를 붙인다. 
-![](https://post-phinf.pstatic.net/MjAxOTAzMTJfNDAg/MDAxNTUyMzk1MzczOTEy.QwkIVHLfolexKKpMEro61F6gpr8uRUF8gu0NSkm_oM4g.00uYpoIpUVfYOFgSdLytBfYoEs3k0yJsCglgUE_IRacg.JPEG/1.jpg?type=w500)
+![대체 텍스트 (강동원)](https://post-phinf.pstatic.net/MjAxOTAzMTJfNDAg/MDAxNTUyMzk1MzczOTEy.QwkIVHLfolexKKpMEro61F6gpr8uRUF8gu0NSkm_oM4g.00uYpoIpUVfYOFgSdLytBfYoEs3k0yJsCglgUE_IRacg.JPEG/1.jpg?type=w1200)
 
 
