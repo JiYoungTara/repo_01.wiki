@@ -19,6 +19,14 @@
 - Restrict :  E | A | C | M  네가지가 있으나 E, A 는 default임
 
 
+### Directive 의 scope 를 설정
+- scope : false -> 새로운 scope 객체를 생성하지 않고 부모가 가진 scope객체를 공유
+- scope : true  -> 새로운 scope 객체를 생성하고 부모 scope 객체를 상속
+- **scope : {...} ** -> isolate scope 를 새롭게 생성
+-> 재사용 가능한 컴포넌트를 만들 때 사용하는데 컴포넌트가 parent scope의 값을 read/write 못하게 하기 위함.
+-> parent scope에 접근 하고 싶을 경우 Binding 전략( = , @, & ) 를 이용해야함.
+
+
 ```
 var myModule = angular.module(...);  
 myModule.directive('directiveName', function (injectables) {  
@@ -29,7 +37,9 @@ myModule.directive('directiveName', function (injectables) {
     replace: false,
     priority: 0,
     transclude: false,
-    scope: false,
+    scope: {
+        dData : '=parentData'
+      }
     terminal: false,
     require: false,
     controller: function($scope, $element, $attrs, $transclude, otherInjectables) { ... },
