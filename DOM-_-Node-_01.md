@@ -21,14 +21,28 @@
 - 루트 노드를 제외한 모든 노드는 단 하나의 부모 노드만 가짐
 ![](http://tcpschool.com/lectures/img_js_node_relationship.png)
 
+### Node 종류
+- document node : HTML 문서 전체를 나타내는 노드
+- element node : 모든 html 요소는 요소 노드, 속성노드를 가질 수 있는 유일한 노드
+- attribute node : 속성노드
+- text node : HTML 문서의 모든 텍스트는 텍스트 노드
+- comment node : 주석 노드
 
-### 노드로의 접근 
-- 자바스크립트로 DOM 노드에 접근하는 방법 : getElemenmtByTagName()  메소드 이용 | 노드간의 관계를 이용
+### Node 로의 접근 : node에 대한 정보로 접근 
+- nodeName :  document.childeNodes[1].nodeName 
+- nodeValue : document.getElementById('test').firstChild.nodeValue = document.getElementById('test1').firstChild.nodeValue
+- nodeType :  document.getElementById('test').firstChild.nodeType // 해당노드의 숫자를 반환 1,2,3,8,9
+-> 노드 고유의 타입을 명시 ( 1: 요소노드 | 2: 속성노드 | 3 :텍스트노드 | 8: 주석노드 | 9: 문서노드 )
 
-### 노드에 대한 정보
-- nodeName :  노드 고유의 이름을 명시
-- nodevalue : 노드의 값을 명시
-- nodeType : 노드 고유의 타입을 명시
+### Node 로의 접근 : 노드 리스트로 접근
+- childNodes : document.getElementById("list").childNodes 
 
+### Node 추가
+- appendChild()
+- insertBefore()
+- insertData()
+- createNode() | createAttribute()
+- removeChild() | removeAttribute()
+- cloneNode()
 
 
