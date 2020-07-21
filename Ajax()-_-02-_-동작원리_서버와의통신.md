@@ -13,3 +13,4 @@
  -> Ajax 호출한 부분에서 서버가 처리한 결과를 받아 그 데이터를 가지고 javascript를 이용해 html, css 페이지 일부분만을 변경
 
 ![](http://tcpschool.com/lectures/img_ajax_ajax_application.png)![](http://tcpschool.com/lectures/img_ajax_other_application.png)
+
