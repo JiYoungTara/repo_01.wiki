@@ -1,3 +1,9 @@
+### 서비스
+- AngularJs 특징중 하나는, 공통적으로 활용할 수 있는 서비스를 만들 수 있고, 만들어 둔 서비스를 Inject받을 수 있음
+- 서비스는 javascript 객체로서 Object, function, array 등 어떤것도 가능
+- 서비스 만드는 법 :  .provider() |  .service()  |  .factory  | value | constant
+
+
 ###  컨트롤러와 서비스 차이
 - 컨트롤러는 $scope 상의 모델을 조작하거나 UI와 밀접하게 여러 기능들을 수행
 - 서비스는 서비스 자체가 싱글톤이라는 특성을 이용해서 컨트롤러간의 통신을 제어하거나,      
