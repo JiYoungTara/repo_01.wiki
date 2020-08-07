@@ -1,3 +1,7 @@
+- $.getScript().done(function(){}).fail(function(){});
+
+
+
 - 캐시 된 스크립트를 가져올 수 있는 $.cachedScript() 
 ```
 $.cachedScript  = function(url, option){
